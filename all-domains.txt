@@ -591,6 +591,8 @@ azuresecuritycenter.onmicrosoft.com
 teamsprotection.onmicrosoft.com
 # Strato idn-homograph
 ѕtrаtо.dе
+# ServeTheHome
+serverthehome.com
 # Malware
 fitgirlrepack.co
 fitgirl-repacks.cc
