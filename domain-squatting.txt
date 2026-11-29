@@ -27,3 +27,6 @@ teamsprotection.onmicrosoft.com
 
 # Strato idn-homograph
 ѕtrаtо.dе
+
+# ServeTheHome
+serverthehome.com
