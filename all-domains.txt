@@ -3095,8 +3095,12 @@ arenagroupservice.net
 mintpigeon.ink
 mail.brisklantern.ink
 mtarounts.com
-ikea.com
-ikea.de
+oddsparrow.ink
+marblesky.ink
+emberfield.sbs
+links.loyalty.email.ikea.com
+ww9.ikea.com
+messagecontent.ikea.com
 # This list contains shady top level domains (TLDs)
 # You can use this list in AdGuard Home
 ||.co
