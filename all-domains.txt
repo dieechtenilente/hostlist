@@ -3064,7 +3064,6 @@ monzaro.life
 tierarztadressen.eu
 adfarm.mediaplex.com
 politikimfokus.click
-worldoftanks.eu
 perfectworld.com
 vidshare-online.com
 epicgameshubham.com
@@ -3102,6 +3101,7 @@ links.loyalty.email.ikea.com
 ww9.ikea.com
 messagecontent.ikea.com
 cinderpeak.sbs
+viplotre.site
 # This list contains shady top level domains (TLDs)
 # You can use this list in AdGuard Home
 ||.co
