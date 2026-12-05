@@ -3102,6 +3102,8 @@ ww9.ikea.com
 messagecontent.ikea.com
 cinderpeak.sbs
 viplotre.site
+tindxole.com
+laji360.com
 # This list contains shady top level domains (TLDs)
 # You can use this list in AdGuard Home
 ||.co
