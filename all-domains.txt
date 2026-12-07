@@ -3108,8 +3108,10 @@ promptlylabs.sbs
 coppervale.sbs
 linkleadsmta.com
 nexoriad.sbs
-mediamarkt.de
 unbindgear.com
+artfulnormal.com
+sensiloedper.com
+auth.mediamarkt.de
 # This list contains shady top level domains (TLDs)
 # You can use this list in AdGuard Home
 ||.co
