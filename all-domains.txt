@@ -3117,6 +3117,10 @@ marblesky.store
 mikvemayim.com
 vwupdate.com
 veriforcepass.com
+nestandloom.sbs
+quonticlandingpages3.com
+qaz.ftbfantay.com
+quiver.doctors.ink
 # This list contains shady top level domains (TLDs)
 # You can use this list in AdGuard Home
 ||.co
