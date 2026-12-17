@@ -3127,6 +3127,9 @@ nexvoro.fit
 qaz.gameroasin.com
 pic-prom.com
 growthmint.ink
+vantrexio.ink
+zenith.bakk-realm.com
+asalsultan.store
 # This list contains shady top level domains (TLDs)
 # You can use this list in AdGuard Home
 ||.co
