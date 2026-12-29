@@ -618,3 +618,28 @@ us.lgrecommends.lgappstv.com
 fr.security.lgtvsdp.com
 pt.elastic.lgwebostv.com
 
+# LG TV Background noise
+aic-ngfts.lge.com
+api.accuweather.com
+cloudfront.xp-assets.aiv-cdn.net
+connect-client.lgthinq.com
+d184dfn36gombl.cloudfront.net
+de.app.lgwebostv.com
+de.elastic.lgwebostv.com
+de.emp.lgsmartplatform.com
+de.info.lgsmartad.com
+de.lgeapi.com
+de.membership.lgwebostv.com
+de.tv.wiselg.com
+discovery.meethue.com
+eic-gfts.tv.wiselg.com
+eic.lgchhomeapp.lgtvcommon.com
+eic-ngfts.lge.com
+eic-ocp.lgtviot.com
+eic.security.lgtvsdp.com
+eic.tv.wiselg.com
+lgtvonline.lge.com
+ngfts.lge.com
+ngfts.tv.wiselg.com
+prov-lg.alphonso.tv
+www.ueiwsp.com
