@@ -38759,6 +38759,8 @@ roventas.sbs
 kaufe.wallasound.eu
 medicinfor.site
 brisklantern.ink
+shopnxtgizmo.com
+orlvento.ink
 # Probabaly never used Google Domains
 google.ae
 google.as
